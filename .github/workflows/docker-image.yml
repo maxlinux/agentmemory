@@ -117,7 +117,7 @@ jobs:
           cache-from: type=gha,scope=docker-image
           cache-to: type=gha,scope=docker-image,mode=max
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: agentmemory-image-${{ steps.v.outputs.version }}
           path: ${{ runner.temp }}/image.tar
